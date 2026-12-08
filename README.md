@@ -4,14 +4,30 @@
 
 **Owner & CTO · Tacos Aragón** | Culiacán, Sinaloa, México
 
-*Self-taught developer. Built a full automation ecosystem for a real restaurant — 9 Docker containers in production on GCP.*
+*Self-taught developer. I built the whole automation ecosystem of a real taco restaurant: 13 services in Docker on Google Cloud, taking real orders and real money every night.*
 
-[![Portfolio](https://img.shields.io/badge/portfolio-gumaro.dev.tacosaragon.com.mx-00e5ff?style=flat-square&logo=googlechrome&logoColor=black)](https://gumaro.dev.tacosaragon.com.mx)
+[![Portfolio](https://img.shields.io/badge/portfolio-gumaro.tacosaragon.com.mx-00e5ff?style=flat-square&logo=googlechrome&logoColor=black)](https://gumaro.tacosaragon.com.mx)
 [![Website](https://img.shields.io/badge/tacosaragon.com.mx-live-00ff88?style=flat-square&logo=googlechrome&logoColor=black)](https://tacosaragon.com.mx)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gumaro_González-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gumaro-antonio-gonz%C3%A1lez-arag%C3%B3n-57644b159)
 [![Email](https://img.shields.io/badge/email-gumaro.gonzalez@tacosaragon.com.mx-a855f7?style=flat-square&logo=gmail&logoColor=white)](mailto:gumaro.gonzalez@tacosaragon.com.mx)
 
 </div>
+
+---
+
+> ### 💳 CoDi payments with pey
+>
+> Customers pay **straight from their bank app** with [CoDi](https://www.banxico.org.mx/sistemas-de-pago/codi-cobro-digital-banco-me.html), Banxico's digital payment request: no account number to copy, no amount to type, no screenshot to send. The charge is sent through **[pey](https://pey.mx)**, and **the order only reaches the kitchen once pey confirms the payment**. If the bank request isn't accepted within 6 minutes, the customer gets a pey link to pay with CoDi or card.
+>
+> Built for **Hackatón México (November 2026)** and now live on the WhatsApp bot, the website and the delivery driver app.
+
+---
+
+## Featured project
+
+### [aragon-bot](https://github.com/Gumagonza1/aragon-bot) · WhatsApp ordering bot
+
+Takes orders in natural language (text, voice notes, photos, WhatsApp catalog carts) with **Gemini 3.8 Flash**. It computes the bill in code, charges delivery by **driving distance** (Google Routes API), registers every order in **Loyverse POS** and charges with **CoDi through pey**. It also tells the customer when the order will be ready based on the real kitchen load, remembers delivery spots for the driver, and keeps the WhatsApp catalog in sync with POS prices. Node.js 24 · whatsapp-web.js · SQLite · Docker.
 
 ---
 
@@ -24,103 +40,114 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-**AI Models & Agents**
+**AI & Agents**
 
-![Claude Sonnet](https://img.shields.io/badge/Claude_Sonnet_4.6-tool_use-000000?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-ordering_bot-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Agentic Loops](https://img.shields.io/badge/Agentic_Loops-multi--agent-00e5ff?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-tool_servers-a855f7?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini_3.8_Flash-ordering_bot_·_invoicing-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-agents_·_CFO_·_PMO-000000?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-public_server_·_tool_servers-a855f7?style=flat-square)
 
-**Frontend & Mobile**
+**Data & ML**
+
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![LightGBM](https://img.shields.io/badge/LightGBM-forecasting-9ACD32?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Mobile**
 
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 **Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-000000?style=flat-square&logo=tailscale&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=flat-square&logo=letsencrypt&logoColor=white)
 
 **Integrations**
 
+![CoDi · pey](https://img.shields.io/badge/CoDi-pey-00A86B?style=flat-square)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Loyverse](https://img.shields.io/badge/Loyverse_POS-FF6600?style=flat-square)
-![Facturama](https://img.shields.io/badge/Facturama_PAC-CFDI_4.0-00b4a0?style=flat-square)
+![Factura.com](https://img.shields.io/badge/Factura.com-CFDI_4.0-00b4a0?style=flat-square)
 ![SAT](https://img.shields.io/badge/SAT-CFDI_4.0-red?style=flat-square)
+![Rappi · Uber Eats · DiDi Food](https://img.shields.io/badge/Rappi_·_Uber_Eats_·_DiDi_Food-delivery_apps-FF441F?style=flat-square)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Routes_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 
 ---
 
 ## Aragón Ecosystem
 
-A fully custom automation platform built from scratch to digitalize a family restaurant. 9 Docker containers running on GCP, handling real orders, invoices, and customers daily.
+A fully custom platform built from scratch to run a family restaurant: 13 services in Docker on a Google Cloud VM (plus Redis), handling orders, payments, deliveries, invoices and accounting every day.
 
 ```
 Customer
-  ├── WhatsApp ──────────► whatsapp-tacos-bot      (Gemini 2.5-flash + Loyverse POS)
-  ├── Phone call ─────────► tacos-aragon-llamadas   (Twilio + Google STT/TTS)
-  ├── Mobile app ─────────► tacos-aragon-app        (React Native + Expo)
-  │                          via tacos-aragon-api   (Claude Sonnet + tool use)
-  ├── Website ────────────► tacos-aragon-web        (Flask + CFDI 4.0)
-  └── Tax / SAT ──────────► tacos-aragon-fiscal     (cfdiclient + SAT SOAP)
+  ├── WhatsApp ─────────────► aragon-bot              (Gemini · Loyverse · CoDi/pey)
+  ├── Website ──────────────► tacos-aragon-web        (Flask · online orders · CFDI · CoDi)
+  ├── AI assistants ────────► mcp-tacos-aragon        (public read-only MCP: menu, hours, order link)
+  ├── Rappi / Uber / DiDi ──► tacos-api + uber/didi sessions (Playwright: prices, sold-out)
+  └── Delivery tracking ────► tacos-aragon-entregas   (driver GPS · live tracking · cash on delivery)
 
-                  ┌──────────────────────────────────────┐
-All services ────►│  orchestrator (Docker Engine API)     │──► Owner (Telegram)
-                  │  health · recovery · CPU priorities   │
-                  │  approval queue · PMO autocorrect     │
-                  └──────────────────────────────────────┘
-                            │
-                  ┌─────────┴─────────┐
-                  │                   │
-          pmo-agent             telegram-dispatcher
-       (Claude Code CLI)       (approval buttons ✅ ❌)
+                 ┌────────────────────────────────────────────────────┐
+All of them ────►│ tacos-api  (central API)                           │
+                 │ sales · kitchen display · CoDi via pey · CFDI      │
+                 │ delivery-app sync · customer accounts              │
+                 └───────────────┬────────────────────────────────────┘
+                                 │
+     ┌───────────────┬───────────┼─────────────┬──────────────────┐
+     ▼               ▼           ▼             ▼                  ▼
+ facturador      cfo-agent    pmo-agent     aragon-mlops   telegram-dispatcher
+ (Telegram       (SAT · P&L   (Claude Code  (sales         (owner alerts
+  invoicing,      · Claude)    fixes ·       forecast)       & commands)
+  Gemini)                      health)
 ```
 
-| Repo | Stack | Description |
-|------|-------|-------------|
-| [whatsapp-tacos-bot](https://github.com/Gumagonza1/whatsapp-tacos-bot) | Node.js · Gemini 2.5-flash · Loyverse | WhatsApp ordering bot with AI + POS integration |
-| [tacos-aragon-monitor](https://github.com/Gumagonza1/tacos-aragon-monitor) | Node.js · Claude Sonnet 4.6 · tool use | Real-time quality monitor with code proposals |
-| [tacos-aragon-api](https://github.com/Gumagonza1/tacos-aragon-api) | Node.js · Express · Claude CLI | Central API: sales, agent, invoicing, accounting |
-| [tacos-aragon-orchestrator](https://github.com/Gumagonza1/tacos-aragon-orchestrator) | Docker Engine API · Node.js · SQLite | Self-healing watchdog with CPU priorities |
-| [pmo-agent](https://github.com/Gumagonza1/pmo-agent) | Node.js · Claude Code CLI · MCP | Autonomous code agent with changelog system |
-| [aragon-git-guardian](https://github.com/Gumagonza1/aragon-git-guardian) | Bash · Claude Code hooks | Pre-push security audit (15 categories) |
-| [tacos-aragon-app](https://github.com/Gumagonza1/tacos-aragon-app) | React Native · Expo · EAS | Internal mobile dashboard |
-| [tacos-aragon-web](https://github.com/Gumagonza1/tacos-aragon-web) | Python · Flask · CFDI 4.0 | Website + electronic invoicing |
-| [tacos-aragon-fiscal](https://github.com/Gumagonza1/tacos-aragon-fiscal) | Python · cfdiclient · SAT SOAP | Bulk SAT CFDI download + fiscal analysis |
-| [tacos-aragon-llamadas](https://github.com/Gumagonza1/tacos-aragon-llamadas) | Node.js · Twilio · Google STT/TTS | Automated voice ordering |
-| [tacos-aragon-wp](https://github.com/Gumagonza1/tacos-aragon-wp) | PHP · WordPress · Facturama | WP plugin: invoicing + Loyverse sync |
-| cfo-aragon-agent | Python · Claude Sonnet · FastAPI | AI CFO — P&L, SAT cross-reference *(private)* |
+| Project | Stack | What it does |
+|---|---|---|
+| [aragon-bot](https://github.com/Gumagonza1/aragon-bot) | Node.js · Gemini · Loyverse · pey | WhatsApp ordering bot with AI, POS registration and CoDi payments |
+| tacos-aragon-api | Node.js · Express · WebSocket · SQLite | Central API: sales, kitchen display, CoDi charges with pey, CFDI invoicing, Rappi / Uber Eats / DiDi Food sync |
+| tacos-aragon-web | Python · Flask · Redis | Public website: menu, online ordering, CoDi checkout, self-service invoicing |
+| tacos-aragon-entregas | Node.js · Express · WebSocket | Delivery service: driver GPS, routes, customer–driver chat, live tracking |
+| tacos-aragon-facturador | Node.js · Gemini · Telegram | Invoicing bot: drafts the CFDI from a tax certificate, ticket photo or voice note; stamps only after a tap |
+| cfo-aragon-agent | Python · FastAPI · Claude Code | AI CFO: bulk SAT CFDI download, P&L, taxes and inventory |
+| pmo-agent | Node.js · Claude Code · MCP | Autonomous code and ops agent with a Docker health watcher |
+| aragon-mlops | Python · DuckDB · LightGBM · Streamlit | Sales forecasting and executive dashboard on 5 years of tickets |
+| mcp-tacos-aragon | Python · MCP | Public read-only MCP server so AI assistants can see the menu and build a WhatsApp order |
+| tacos-aragon-app | React Native · Expo | Owner dashboard: sales, AI agent, CFO, deliveries, sold-out items |
+| tacos-aragon-repartidor | React Native · Expo | Delivery driver app |
+| Android apps | Android | Kitchen display, Rappi order alarm, and a tablet that poses as a Bluetooth printer to route delivery-app tickets to the kitchen printer |
+| portfolio-aragon | Python · Flask | [gumaro.tacosaragon.com.mx](https://gumaro.tacosaragon.com.mx) |
+
+Only aragon-bot is public; the rest are private because they hold the business's day-to-day operation.
 
 ---
 
-## In Production
+## In production
 
-- ✅ 9 Docker containers on GCP Linux (migrated from Windows Server)
-- ✅ WhatsApp bot taking real orders with Gemini AI + Loyverse POS auto-registration
-- ✅ Quality monitor (Claude Sonnet) watching every conversation in real-time
-- ✅ Voice ordering via automated phone system (Twilio → STT → POS → TTS)
-- ✅ CFDI 4.0 electronic invoicing (Facturama PAC)
-- ✅ Internal mobile app with sales dashboard + AI chat agent
-- ✅ AI CFO agent for accounting, P&L, and SAT fiscal analysis
-- ✅ Self-healing orchestrator with Docker Engine API, CPU priority management
-- ✅ PMO agent: autonomous code corrections via Claude Code CLI
-- ✅ Git Guardian: pre-push security audit (tokens, PII, bank data, GPS, phones)
-- ✅ Monthly customer retention campaigns with personalized AI-generated promos
-- ✅ Tailscale mesh network connecting all services
+- ✅ **CoDi payments with pey**: the order goes to the kitchen when the bank confirms (WhatsApp, website and driver app)
+- ✅ WhatsApp bot taking real orders with Gemini, auto-registered in Loyverse POS
+- ✅ Delivery charged by driving distance, live order tracking and a driver app
+- ✅ Kitchen display with real-time load, used to quote prep times to customers
+- ✅ Rappi, Uber Eats and DiDi Food kept in sync: prices and sold-out items
+- ✅ CFDI 4.0 electronic invoicing (Factura.com), self-service on the website and by Telegram
+- ✅ AI CFO for accounting, P&L and SAT analysis
+- ✅ Sales forecasting with LightGBM and a daily forecast on Telegram
+- ✅ Public MCP server so AI assistants can read the menu and hours
+- ✅ Autonomous PMO agent that fixes recurring errors with Claude Code
+- ✅ Monthly retention campaigns with personalized AI-generated promos, sent only after owner approval
 
 ---
 
 ## About
 
-Restaurant owner and self-taught developer. Since 2020 I've built every tool myself — no team, all running in production, handling real money and real customers daily.
+Restaurant owner and self-taught developer. I've built every tool myself, with no team, all in production and handling real money and real customers every day.
 
 > *Building intelligent systems for the businesses that actually run Mexico.*
 
@@ -131,117 +158,62 @@ Restaurant owner and self-taught developer. Since 2020 I've built every tool mys
 
 ---
 
-## Stack
+> ### 💳 Cobro con CoDi a través de pey
+>
+> Los clientes pagan **directo desde la app de su banco** con [CoDi](https://www.banxico.org.mx/sistemas-de-pago/codi-cobro-digital-banco-me.html), el cobro digital de Banxico: sin copiar CLABE, sin escribir el monto, sin mandar captura. El cobro sale por **[pey](https://pey.mx)** y **el pedido entra a la cocina solo cuando pey confirma el pago**. Si el cliente no acepta la solicitud del banco en 6 minutos, le llega una liga de pey para pagar con CoDi o tarjeta.
+>
+> Hecho para el **Hackatón México (noviembre de 2026)** y ya funciona en el bot de WhatsApp, el sitio web y la app del repartidor.
 
-**Runtime & Backend**
+## Proyecto destacado
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+### [aragon-bot](https://github.com/Gumagonza1/aragon-bot) · bot de pedidos por WhatsApp
 
-**Modelos IA y Agentes**
-
-![Claude Sonnet](https://img.shields.io/badge/Claude_Sonnet_4.6-tool_use-000000?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-bot_pedidos-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Agentic Loops](https://img.shields.io/badge/Loops_Agénticos-multi--agente-00e5ff?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-tool_servers-a855f7?style=flat-square)
-
-**Frontend & Mobile**
-
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Infraestructura**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-000000?style=flat-square&logo=tailscale&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?style=flat-square&logo=letsencrypt&logoColor=white)
-
-**Integraciones**
-
-![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
-![Loyverse](https://img.shields.io/badge/Loyverse_POS-FF6600?style=flat-square)
-![Facturama](https://img.shields.io/badge/Facturama_PAC-CFDI_4.0-00b4a0?style=flat-square)
-![SAT](https://img.shields.io/badge/SAT-CFDI_4.0-red?style=flat-square)
-![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-
----
+Toma pedidos en lenguaje natural (texto, notas de voz, fotos y carritos del catálogo de WhatsApp) con **Gemini 3.8 Flash**. Arma la cuenta en código, cobra el envío por **kilómetros de ruta** (Google Routes API), registra cada orden en **Loyverse POS** y cobra con **CoDi a través de pey**. Además dice en cuánto estará el pedido según la carga real de la cocina, recuerda los lugares de entrega para el repartidor y mantiene el catálogo de WhatsApp con los precios del punto de venta. Node.js 24 · whatsapp-web.js · SQLite · Docker.
 
 ## Ecosistema Aragón
 
-Plataforma de automatización construida desde cero para digitalizar un restaurante familiar. 9 contenedores Docker en GCP, procesando pedidos, facturas y clientes reales todos los días.
+Plataforma construida desde cero para operar un restaurante familiar: 13 servicios en Docker en una VM de Google Cloud (más Redis), con pedidos, cobros, entregas, facturas y contabilidad todos los días.
 
-```
-Cliente
-  ├── WhatsApp ──────────► whatsapp-tacos-bot      (Gemini 2.5-flash + Loyverse POS)
-  ├── Llamada ────────────► tacos-aragon-llamadas   (Twilio + Google STT/TTS)
-  ├── App móvil ──────────► tacos-aragon-app        (React Native + Expo)
-  │                          via tacos-aragon-api   (Claude Sonnet + tool use)
-  ├── Sitio web ──────────► tacos-aragon-web        (Flask + CFDI 4.0)
-  └── SAT / Fiscal ───────► tacos-aragon-fiscal     (cfdiclient + SAT SOAP)
+| Proyecto | Stack | Qué hace |
+|---|---|---|
+| [aragon-bot](https://github.com/Gumagonza1/aragon-bot) | Node.js · Gemini · Loyverse · pey | Bot de pedidos por WhatsApp con IA, registro en el POS y cobro con CoDi |
+| tacos-aragon-api | Node.js · Express · WebSocket · SQLite | API central: ventas, pantalla de cocina, cobros CoDi con pey, facturación CFDI, sincronización con Rappi / Uber Eats / DiDi Food |
+| tacos-aragon-web | Python · Flask · Redis | Sitio web: carta, pedidos en línea, pago con CoDi, autofacturación |
+| tacos-aragon-entregas | Node.js · Express · WebSocket | Servicio de entregas: GPS del repartidor, rutas, chat cliente–repartidor, rastreo en vivo |
+| tacos-aragon-facturador | Node.js · Gemini · Telegram | Bot de facturación: arma el CFDI con la constancia, la foto del ticket o una nota de voz; timbra solo con un toque |
+| cfo-aragon-agent | Python · FastAPI · Claude Code | CFO con IA: descarga masiva de CFDI del SAT, estado de resultados, impuestos e inventario |
+| pmo-agent | Node.js · Claude Code · MCP | Agente autónomo de código y operación, con vigía de salud de Docker |
+| aragon-mlops | Python · DuckDB · LightGBM · Streamlit | Pronóstico de ventas y tablero ejecutivo con 5 años de tickets |
+| mcp-tacos-aragon | Python · MCP | Servidor MCP público de solo lectura: los asistentes de IA ven la carta y arman el pedido por WhatsApp |
+| tacos-aragon-app | React Native · Expo | Tablero del dueño: ventas, agente IA, CFO, entregas, productos agotados |
+| tacos-aragon-repartidor | React Native · Expo | App del repartidor |
+| Apps Android | Android | Pantalla de cocina, alarma de pedidos de Rappi y una tablet que se hace pasar por impresora Bluetooth para mandar los tickets de las apps de reparto a la impresora de cocina |
+| portfolio-aragon | Python · Flask | [gumaro.tacosaragon.com.mx](https://gumaro.tacosaragon.com.mx) |
 
-                  ┌──────────────────────────────────────┐
-Todos los         │  orquestador (Docker Engine API)      │──► Admin (Telegram)
-servicios ───────►│  salud · recuperación · prioridades CPU│
-                  │  aprobaciones · auto-corrección PMO   │
-                  └──────────────────────────────────────┘
-                            │
-                  ┌─────────┴─────────┐
-                  │                   │
-          pmo-agent             telegram-dispatcher
-       (Claude Code CLI)       (botones ✅ ❌)
-```
-
-| Repo | Stack | Descripción |
-|------|-------|-------------|
-| [whatsapp-tacos-bot](https://github.com/Gumagonza1/whatsapp-tacos-bot) | Node.js · Gemini 2.5-flash · Loyverse | Bot de pedidos WhatsApp con IA + registro POS |
-| [tacos-aragon-monitor](https://github.com/Gumagonza1/tacos-aragon-monitor) | Node.js · Claude Sonnet 4.6 · tool use | Monitor de calidad en tiempo real con propuestas de código |
-| [tacos-aragon-api](https://github.com/Gumagonza1/tacos-aragon-api) | Node.js · Express · Claude CLI | API central: ventas, agente, facturación, contabilidad |
-| [tacos-aragon-orchestrator](https://github.com/Gumagonza1/tacos-aragon-orchestrator) | Docker Engine API · Node.js · SQLite | Watchdog auto-recuperable con prioridades CPU |
-| [pmo-agent](https://github.com/Gumagonza1/pmo-agent) | Node.js · Claude Code CLI · MCP | Agente de código autónomo con sistema de changelog |
-| [aragon-git-guardian](https://github.com/Gumagonza1/aragon-git-guardian) | Bash · Claude Code hooks | Auditoría de seguridad pre-push (15 categorías) |
-| [tacos-aragon-app](https://github.com/Gumagonza1/tacos-aragon-app) | React Native · Expo · EAS | Dashboard móvil interno |
-| [tacos-aragon-web](https://github.com/Gumagonza1/tacos-aragon-web) | Python · Flask · CFDI 4.0 | Sitio web + facturación electrónica |
-| [tacos-aragon-fiscal](https://github.com/Gumagonza1/tacos-aragon-fiscal) | Python · cfdiclient · SAT SOAP | Descarga masiva CFDI + análisis fiscal |
-| [tacos-aragon-llamadas](https://github.com/Gumagonza1/tacos-aragon-llamadas) | Node.js · Twilio · Google STT/TTS | Pedidos por llamada automática |
-| [tacos-aragon-wp](https://github.com/Gumagonza1/tacos-aragon-wp) | PHP · WordPress · Facturama | Plugin WP: facturación + Loyverse |
-| cfo-aragon-agent | Python · Claude Sonnet · FastAPI | Agente CFO con IA — P&L, cruces SAT *(privado)* |
-
----
+Solo aragon-bot es público; los demás son privados porque llevan la operación diaria del negocio.
 
 ## En producción
 
-- ✅ 9 contenedores Docker en GCP Linux (migrado desde Windows Server)
-- ✅ Bot WhatsApp tomando pedidos reales con Gemini AI + registro automático en Loyverse POS
-- ✅ Monitor de calidad (Claude Sonnet) vigilando cada conversación en tiempo real
-- ✅ Pedidos por llamada automática (Twilio → STT → POS → TTS)
-- ✅ Facturación electrónica CFDI 4.0 (Facturama PAC)
-- ✅ App móvil interna con dashboard de ventas + agente IA por chat
-- ✅ Agente CFO con IA para contabilidad, P&L y análisis fiscal SAT
-- ✅ Orquestador auto-recuperable con Docker Engine API y prioridades de CPU
-- ✅ Agente PMO: correcciones de código autónomas via Claude Code CLI
-- ✅ Git Guardian: auditoría de seguridad pre-push (tokens, PII, datos bancarios, GPS, teléfonos)
-- ✅ Campañas mensuales de retención con promos personalizadas por IA
-- ✅ Red mesh Tailscale conectando todos los servicios
-
----
+- ✅ **Cobro con CoDi vía pey**: el pedido va a la cocina cuando el banco confirma (WhatsApp, sitio web y app del repartidor)
+- ✅ Bot de WhatsApp tomando pedidos reales con Gemini, registrados solos en Loyverse POS
+- ✅ Envío cobrado por kilómetros de ruta, rastreo del pedido en vivo y app del repartidor
+- ✅ Pantalla de cocina con la carga en tiempo real, con la que se le dice al cliente en cuánto estará su pedido
+- ✅ Rappi, Uber Eats y DiDi Food sincronizados: precios y productos agotados
+- ✅ Facturación electrónica CFDI 4.0 (Factura.com), en el sitio web y por Telegram
+- ✅ CFO con IA para contabilidad, estado de resultados y análisis del SAT
+- ✅ Pronóstico de ventas con LightGBM y aviso diario por Telegram
+- ✅ Servidor MCP público para que los asistentes de IA consulten la carta y el horario
+- ✅ Agente PMO que corrige errores recurrentes con Claude Code
+- ✅ Campañas mensuales de retención con promociones personalizadas por IA, que salen solo con la aprobación del dueño
 
 ## Contexto
 
-Restaurantero y desarrollador. Desde 2020 construí cada herramienta yo mismo — sin equipo, en producción real, con dinero y clientes reales todos los días.
+Restaurantero y desarrollador autodidacta. Construí cada herramienta yo mismo, sin equipo, en producción real y con dinero y clientes reales todos los días.
 
 > *Construyendo sistemas inteligentes para los negocios que realmente mueven México.*
 
 ---
 
 <div align="center">
-<sub>Culiacán, Sinaloa · Tacos Aragón · Mar–Dom 6pm–11:30pm</sub>
+<sub>Culiacán, Sinaloa · Tacos Aragón · Mar–Dom 6 pm – 12:30 am</sub>
 </div>
