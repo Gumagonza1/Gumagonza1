@@ -25,7 +25,7 @@
 
 ## Featured project
 
-### [aragon-bot](https://github.com/Gumagonza1/aragon-bot) · WhatsApp ordering bot
+### aragon-bot · WhatsApp ordering bot
 
 Takes orders in natural language (text, voice notes, photos, WhatsApp catalog carts) with **Gemini 3.8 Flash**. It computes the bill in code, charges delivery by **driving distance** (Google Routes API), registers every order in **Loyverse POS** and charges with **CoDi through pey**. It also tells the customer when the order will be ready based on the real kitchen load, remembers delivery spots for the driver, and keeps the WhatsApp catalog in sync with POS prices. Node.js 24 · whatsapp-web.js · SQLite · Docker.
 
@@ -111,7 +111,7 @@ All of them ────►│ tacos-api  (central API)                         
 
 | Project | Stack | What it does |
 |---|---|---|
-| [aragon-bot](https://github.com/Gumagonza1/aragon-bot) | Node.js · Gemini · Loyverse · pey | WhatsApp ordering bot with AI, POS registration and CoDi payments |
+| aragon-bot | Node.js · Gemini · Loyverse · pey | WhatsApp ordering bot with AI, POS registration and CoDi payments |
 | tacos-aragon-api | Node.js · Express · WebSocket · SQLite | Central API: sales, kitchen display, CoDi charges with pey, CFDI invoicing, Rappi / Uber Eats / DiDi Food sync |
 | tacos-aragon-web | Python · Flask · Redis | Public website: menu, online ordering, CoDi checkout, self-service invoicing |
 | tacos-aragon-entregas | Node.js · Express · WebSocket | Delivery service: driver GPS, routes, customer–driver chat, live tracking |
@@ -125,7 +125,7 @@ All of them ────►│ tacos-api  (central API)                         
 | Android apps | Android | Kitchen display, Rappi order alarm, and a tablet that poses as a Bluetooth printer to route delivery-app tickets to the kitchen printer |
 | portfolio-aragon | Python · Flask | [gumaro.tacosaragon.com.mx](https://gumaro.tacosaragon.com.mx) |
 
-Only aragon-bot is public; the rest are private because they hold the business's day-to-day operation.
+All repositories are private because they hold the business's day-to-day operation.
 
 ---
 
@@ -166,7 +166,7 @@ Restaurant owner and self-taught developer. I've built every tool myself, with n
 
 ## Proyecto destacado
 
-### [aragon-bot](https://github.com/Gumagonza1/aragon-bot) · bot de pedidos por WhatsApp
+### aragon-bot · bot de pedidos por WhatsApp
 
 Toma pedidos en lenguaje natural (texto, notas de voz, fotos y carritos del catálogo de WhatsApp) con **Gemini 3.8 Flash**. Arma la cuenta en código, cobra el envío por **kilómetros de ruta** (Google Routes API), registra cada orden en **Loyverse POS** y cobra con **CoDi a través de pey**. Además dice en cuánto estará el pedido según la carga real de la cocina, recuerda los lugares de entrega para el repartidor y mantiene el catálogo de WhatsApp con los precios del punto de venta. Node.js 24 · whatsapp-web.js · SQLite · Docker.
 
@@ -176,7 +176,7 @@ Plataforma construida desde cero para operar un restaurante familiar: 13 servici
 
 | Proyecto | Stack | Qué hace |
 |---|---|---|
-| [aragon-bot](https://github.com/Gumagonza1/aragon-bot) | Node.js · Gemini · Loyverse · pey | Bot de pedidos por WhatsApp con IA, registro en el POS y cobro con CoDi |
+| aragon-bot | Node.js · Gemini · Loyverse · pey | Bot de pedidos por WhatsApp con IA, registro en el POS y cobro con CoDi |
 | tacos-aragon-api | Node.js · Express · WebSocket · SQLite | API central: ventas, pantalla de cocina, cobros CoDi con pey, facturación CFDI, sincronización con Rappi / Uber Eats / DiDi Food |
 | tacos-aragon-web | Python · Flask · Redis | Sitio web: carta, pedidos en línea, pago con CoDi, autofacturación |
 | tacos-aragon-entregas | Node.js · Express · WebSocket | Servicio de entregas: GPS del repartidor, rutas, chat cliente–repartidor, rastreo en vivo |
@@ -190,7 +190,7 @@ Plataforma construida desde cero para operar un restaurante familiar: 13 servici
 | Apps Android | Android | Pantalla de cocina, alarma de pedidos de Rappi y una tablet que se hace pasar por impresora Bluetooth para mandar los tickets de las apps de reparto a la impresora de cocina |
 | portfolio-aragon | Python · Flask | [gumaro.tacosaragon.com.mx](https://gumaro.tacosaragon.com.mx) |
 
-Solo aragon-bot es público; los demás son privados porque llevan la operación diaria del negocio.
+Todos los repositorios son privados porque llevan la operación diaria del negocio.
 
 ## En producción
 
